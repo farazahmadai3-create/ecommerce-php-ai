@@ -1,7 +1,20 @@
- /vendor/
-/.env
+# Composer dependencies
+/vendor/
+
+# Environment files
+.env
+
+# Node packages
 /node_modules/
+
+# Logs and cache
 /storage/
+*.log
+
+# IDE files
 /.idea/
-/*.log
+/.vscode/
+
+# Misc
+.DS_Store
 
